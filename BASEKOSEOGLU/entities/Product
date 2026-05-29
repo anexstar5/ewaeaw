@@ -1,0 +1,48 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "\u00dcr\u00fcn Ad\u0131"
+    },
+    "description": {
+      "type": "string",
+      "title": "A\u00e7\u0131klama"
+    },
+    "category": {
+      "type": "string",
+      "title": "Kategori",
+      "enum": [
+        "Kabuklu F\u0131nd\u0131k",
+        "Nat\u00fcrel \u0130\u00e7 F\u0131nd\u0131k",
+        "Kavrulmu\u015f F\u0131nd\u0131k",
+        "K\u0131y\u0131lm\u0131\u015f F\u0131nd\u0131k",
+        "F\u0131nd\u0131k Unu",
+        "F\u0131nd\u0131k P\u00fcresi",
+        "Beyazlat\u0131lm\u0131\u015f F\u0131nd\u0131k",
+        "F\u0131nd\u0131k Kabu\u011fu"
+      ]
+    },
+    "image_url": {
+      "type": "string",
+      "title": "G\u00f6rsel URL"
+    },
+    "size_options": {
+      "type": "string",
+      "title": "Boyut Se\u00e7enekleri"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "title": "\u00d6ne \u00c7\u0131kan"
+    },
+    "order": {
+      "type": "number",
+      "title": "S\u0131ra"
+    }
+  },
+  "required": [
+    "name",
+    "category"
+  ]
+}

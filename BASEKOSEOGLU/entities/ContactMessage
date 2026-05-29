@@ -1,0 +1,41 @@
+{
+  "name": "ContactMessage",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Ad Soyad"
+    },
+    "email": {
+      "type": "string",
+      "title": "E-posta"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Telefon"
+    },
+    "subject": {
+      "type": "string",
+      "title": "Konu"
+    },
+    "message": {
+      "type": "string",
+      "title": "Mesaj"
+    },
+    "status": {
+      "type": "string",
+      "title": "Durum",
+      "enum": [
+        "Yeni",
+        "Okundu",
+        "Yan\u0131tland\u0131"
+      ],
+      "default": "Yeni"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "message"
+  ]
+}
